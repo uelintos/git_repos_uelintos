@@ -1,0 +1,21 @@
+.header{
+    background-color: var(--primary-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding:180px 0 40px 0;
+    margin-bottom: 80px;
+}
+
+.profile_picture{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 20px auto;
+}
+
+.name{
+    font-size: 18px;
+    color: var(--secondary-color);
+
+}
